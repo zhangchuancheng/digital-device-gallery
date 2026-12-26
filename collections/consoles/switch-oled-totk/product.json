@@ -1,0 +1,14 @@
+{
+  "id": "switch-oled-totk",
+  "category": "consoles",
+  "order": 2,
+  "info": {
+    "name": "Nintendo Switch OLED",
+    "brand": "Nintendo 任天堂",
+    "model": "Nintendo Switch OLED",
+    "edition": "王国之泪限定版",
+    "color": "金绿、金白配色",
+    "work": "塞尔达传说：王国之泪",
+    "series": "The Legend of Zelda: Tears of the Kingdom Edition"
+  }
+}

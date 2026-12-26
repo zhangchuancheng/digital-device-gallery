@@ -1,0 +1,14 @@
+{
+  "id": "lite-hyrule",
+  "category": "consoles",
+  "order": 14,
+  "info": {
+    "name": "Nintendo Switch Lite",
+    "brand": "Nintendo 任天堂",
+    "model": "Nintendo Switch Lite",
+    "edition": "海拉鲁限定版",
+    "color": "金色",
+    "work": "塞尔达传说",
+    "series": "Hyrule Edition"
+  }
+}
