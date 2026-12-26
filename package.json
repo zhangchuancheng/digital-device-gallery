@@ -1,0 +1,23 @@
+{
+  "name": "private-device-gallery",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/prepare.mjs && vite --host 127.0.0.1",
+    "build": "tsc --noEmit && node tools/build.mjs",
+    "assets": "node tools/prepare.mjs",
+    "check:public": "tsc --noEmit && node tools/check.mjs --sources-only",
+    "check": "tsc --noEmit && node tools/check.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "@types/three": "0.180.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.5"
+  }
+}

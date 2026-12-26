@@ -1,0 +1,13 @@
+node_modules/
+.checks/
+__pycache__/
+*.blend[0-9]*
+*.pyc
+*.log
+
+# Third-party source photographs are local working files.
+/collections/*/*/references/*
+!/collections/*/*/references/*.md
+!/collections/*/*/references/*.json
+.env
+.env.*

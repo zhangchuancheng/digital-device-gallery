@@ -1,0 +1,32 @@
+{
+  "xbox-ghost-cipher": {
+    "glb": "a307ff070c9841e1",
+    "config": "8af56390667c8a28b0010536938c420666d37f2a8aa7580c97ae304b1dc4b9f3",
+    "sheet": "d0e421ab65ce392217357d8210824f35b8d3f0ee483d1cbb102ef1014c43e4a4"
+  },
+  "made68-eva01": {
+    "glb": "e5fa146c66af7be3",
+    "config": "b7960f204582903421c006e8bef87f9321273fad6e121f29ab7857a1dc7c5ff9",
+    "sheet": "4ba647f59d6fc4e569a39b411d58f026cca3f2f9cda649f5b3688d0b54df4179"
+  },
+  "deathadder4-eva01": {
+    "glb": "d9bdb57f0665fb3b",
+    "config": "2ede31eb47e7cd9e297b6539b3deb9d59b05beac1f820e2d2d64c8926fd7634d",
+    "sheet": "cae7326541d67d86d35142a8155d3d9894b7f12eff7af58c7e7eae7004ff0617"
+  },
+  "centauri80-rei": {
+    "glb": "b7499e9b2e594af2",
+    "config": "c136fa24f3a5909f195af7de02b8685612feeb7a62897fdbd7c6991ea8e876b1",
+    "sheet": "b3e5bb250693b24668ba90d7120f0e8092738239a918cdbe2932e595fd4a52f0"
+  },
+  "centauri80-mari": {
+    "glb": "033ffb92dad2af14",
+    "config": "508dd418c422371156133754eb0ab6042c11a4957f7e220a3165061248291d85",
+    "sheet": "7adf91e4990b0d916281d2b27706aa28383cdc02728dfe587151d2d928fc51e5"
+  },
+  "centauri60-asuka": {
+    "glb": "2033d641bb861b03",
+    "config": "9c103f075d8a4c28fd3a8b22dca62baecaea3aa554e2178c78ad3c60de8796e0",
+    "sheet": "28ac6ad5e30ff42a33b70068d59706e04fb83a200c9c08f93a0e81d2e71450f0"
+  }
+}

@@ -1,0 +1,7 @@
+* -text
+*.glb binary
+*.blend binary
+*.png binary
+*.webp binary
+*.hdr binary
+runtime/payload/*.js binary

@@ -1,0 +1,88 @@
+// EVA-08 • Deep violet hardware, pink satin aluminium and the Mari dock.
+const {board,plate,relief,isolate,brand,setting,partner,word,bars,mark}=require('./engraved.cjs')
+const {drawing,signature}=require('./mari-ink.cjs')
+const {kanji}=require('./centauri-type.cjs')
+const {Path2D}=require('@napi-rs/canvas')
+const {input,write}=board('centauri80-mari')
+const metal='#deb2c2',coat='#ebc4d2',ink='#462c3b',thin='#75465a',blue='#25265e',ivory='#fff9f4'
+function screen(src){
+ // Register the higher-resolution exact product drawing to the eye centres
+ // and shoulders in screen.jpg. Use the bezel's pale pink as the matte.
+ const c=plate(925,760,'#eed8e2',blue)
+ c.save();c.translate(131,34);c.scale(1.022,1.056)
+ const path=new Path2D('M50 723L104 655L91 579L82 565L77 531L84 523L82 517L95 508L104 468Q108 454 194 459L173 356L175 412L167 372L155 433L158 349L144 296L143 348Q119 286 132 219C116 94 228 -28 330 3Q384 -15 455 61Q480 95 493 134L500 129L502 169L499 212L502 247L491 316Q490 354 473 386L470 412Q499 484 565 588L592 597L602 643L614 651L612 667L640 723ZM219 468L232 474L227 385L266 414Q248 426 219 468ZM271 488L279 438L294 427L305 430L292 452Q294 476 271 488ZM425 426L442 438L449 418L472 573L436 553L420 526L427 507L420 499L425 475L433 468Z')
+ c.clip(path,'evenodd')
+ c.drawImage(src.src.canvas,-389,-567.5)
+ c.restore()
+ return c
+}
+async function engrave(){
+ const src=await input('back.jpg')
+ const panel=plate(6144,1024,metal,ink,694,100)
+ drawing(panel,285.33,.62,120.24,95.56)
+ bars(panel,10,15,107,4.94,32,.358)
+ bars(panel,580.1,15,98,4.9,31,.413)
+ word(panel,'EVA-08',11.4,28.82,39.96,5.86,18)
+ word(panel,'CENTAURI-80',605.44,28.83,71.58,6.06,16)
+ isolate(panel,src,[119,520,226,574],[10.28,36.1,29,12.68],[18,81],ink)
+ for(const [i,t] of ['警','報'].entries()){
+    for(const [j,d] of kanji[t].entries())mark(panel,d,652.4+i*12.18,37.01,11.35,9.34,5.417+j*1.6,'square')
+ }
+ word(panel,'TOP SECRET',11.8,49.1,25.47,2.28,13.31)
+ word(panel,'EVANGELION',648.77,49.1,28.6,2.4,12)
+ word(panel,'CONFIDENTIAL',11.19,55.69,51.28,4.1,14.02)
+ word(panel,'CAUTION',644.23,55.69,31.95,4.1,14.17)
+ // Avoid re-typing unreadable regulatory characters from the far flange.
+ isolate(panel,src,[122,639,386,699],[10.51,65,72.63,15.417],[13,52],thin)
+ isolate(panel,src,[847,245,924,264],[599,65,77,15.41],[4,21],thin)
+ const a='M5 94V6H94M7 8L96 94'
+ mark(panel,a,108.9,71.9,8.8,8.3,7)
+ mark(panel,a,586,71.9,-8.8,8.3,7)
+ word(panel,'YOU SMELL NICE.',166.7,46.1,91.35,5.87,12.46,21.02)
+ word(panel,'LIKE LCL.',443.7,46.1,55.17,5.87,12.67,22.51)
+ write(panel,'Panel');write(relief(panel,.88),'PanelEtch')
+ const mast=plate(3850,434,'#cecccc','#48414a',625,70.45)
+ mast.translate(0,-14.7);signature(mast)
+ write(mast,'Signature');write(relief(mast,.949),'SignEtch')
+ // Silhouette of the plain mark without the text ring, at x874 y694.
+ const emblem=plate(918,890,metal,ink,430,420)
+ emblem.fill(new Path2D('M78 84L86 74Q162 184 163 74Q190 34 262 33L258 76L240 127L271 97L296 81L338 92L392 139L384 165L349 182L296 204L301 217L324 218L342 239L357 285L345 301L364 330L352 369L360 386ZM36 178H61L111 232V185H105V178H120V184H116V266L49 201V259H57V265H37V259H43V187ZM131 178H160V185H156V257H162V263H131V257H137V184H131ZM158 219L184 210V231ZM185 264H205L215 242ZM133 274H179Q227 287 190 316L221 354H193L161 318H157V350H165V356H133V350H139V281H133ZM158 280V313Q191 314 185 292Q182 279 158 280ZM208 275H242L286 341V358Z'),'evenodd')
+ write(emblem,'Insignia')
+ const maker=plate(1656,478,metal,'#be8c9b',800,231)
+ brand(maker,48,16,727,132)
+ maker.fillStyle=maker.strokeStyle=thin
+ word(maker,'MAGNETIC SWITCH KEYBOARD',48,181,719,29.8,12.2,18.72)
+ write(maker,'Maker');write(relief(maker,2.8,true),'MakerEtch')
+ const copy=plate(1092,313,metal,ink,309,86)
+ copy.translate(-43,-119)
+ copy.lineWidth=5;copy.lineCap='round';copy.lineJoin='round'
+ copy.beginPath();copy.arc(84,161,30.7,0,2*Math.PI);copy.stroke()
+ copy.stroke(new Path2D('M97 151C69 123 60 196 97 173M132 134V192M160 149L132 172M143 164L161 191M177 133V192M177 164C181 147 211 140 211 167V192M262 193V163Q261 142 229 154M262 169Q225 163 229 183Q234 197 262 188M278 192V150M278 169Q281 150 297 150M340 193V163Q339 142 307 154M340 169Q303 163 307 183Q312 197 340 188'))
+ write(copy,'Khara')
+ const cast=plate(2350,86,metal,'#fae7eb',1175,43)
+ word(cast,'DESIGNED BY MELGEEK POWERED BY MELGEEK',8,6,1159,31,14.8,15.16)
+ write(cast,'Cast');write(relief(cast,1.97,true),'CastEtch')
+ const tag=plate(2154,119,blue,'#746c9e',1077,59.5)
+ word(tag,'MARI MAKINAMI ILLUSTRIOUS',10,8,1057,43.5,14.33,16.8)
+ write(tag,'Tag')
+ const edge=plate(3196,226,coat,ivory,1598,113)
+ word(edge,'EVA-08',8,8,752,94,19,16.2)
+ word(edge,'CENTAURI',793,14,224,17.25,15.5,15.11)
+ word(edge,'EVANGELION PRODUCTION MODEL CUSTOM TYPE-08',793,43,790,16.55,15.07,16.14)
+ edge.fillStyle='#c12868';bars(edge,793,73,783,20.91,61,.422)
+ write(edge,'Sidewall');write(relief(edge,.95),'SideEtch')
+ const front=plate(2048,205,coat,ivory,1000,100)
+ partner(front);write(front,'Partner')
+ const lock=plate(680,391,blue,'#faf6ea',340,195.5)
+ word(lock,'WARNING',17,18,304,34,15.4)
+ mark(lock,'M0 0H100L50 100Z',124,88,92.17,78.1,0)
+ write(lock,'Latch')
+ const dial=plate(1024,1024,'#292b6b','#fff8ff')
+ setting(dial,'SETTING',512,512,431,59.4,Math.PI/2,1.21)
+ write(dial,'Dial')
+ write(screen(await input('artwork.jpg')),'Screen')
+ const label=plate(1920,108,'#07090e','#f6edf3')
+ word(label,'MARI MAKINAMI ILLUSTRIOUS',22,9,1876,90,14.8,17.39)
+ write(label,'Bezel')
+}
+engrave().catch(e=>{console.error(e);process.exitCode=1})
