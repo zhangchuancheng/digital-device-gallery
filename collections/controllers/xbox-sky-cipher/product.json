@@ -1,0 +1,14 @@
+{
+  "id": "xbox-sky-cipher",
+  "category": "controllers",
+  "order": 37,
+  "info": {
+    "name": "Xbox 无线控制器",
+    "brand": "Microsoft 微软",
+    "model": "Xbox Wireless Controller",
+    "edition": "Sky Cipher 特别版",
+    "color": "透明蓝",
+    "work": "",
+    "series": "Cipher"
+  }
+}

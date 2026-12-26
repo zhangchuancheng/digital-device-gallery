@@ -1,0 +1,14 @@
+{
+  "id": "xbox-ghost-cipher",
+  "category": "controllers",
+  "order": 36,
+  "info": {
+    "name": "Xbox 无线控制器",
+    "brand": "Microsoft 微软",
+    "model": "Xbox Wireless Controller",
+    "edition": "Ghost Cipher 特别版",
+    "color": "透明白",
+    "work": "",
+    "series": "Cipher"
+  }
+}

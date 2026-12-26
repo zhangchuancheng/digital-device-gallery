@@ -1,0 +1,14 @@
+{
+  "id": "xbox-doom",
+  "category": "controllers",
+  "order": 38,
+  "info": {
+    "name": "Xbox 无线控制器",
+    "brand": "Microsoft 微软",
+    "model": "Xbox Wireless Controller",
+    "edition": "毁灭战士：黑暗时代限定版",
+    "color": "绿色",
+    "work": "毁灭战士：黑暗时代",
+    "series": "DOOM: The Dark Ages"
+  }
+}
