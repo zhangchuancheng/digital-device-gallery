@@ -1,0 +1,14 @@
+{
+  "id": "pro-smash",
+  "category": "controllers",
+  "order": 42,
+  "info": {
+    "name": "Switch Pro 手柄",
+    "brand": "Nintendo 任天堂",
+    "model": "Nintendo Switch Pro Controller",
+    "edition": "任天堂明星大乱斗 特别版限定款",
+    "color": "黑白配色",
+    "work": "任天堂明星大乱斗 特别版",
+    "series": "Super Smash Bros. Ultimate Edition"
+  }
+}
