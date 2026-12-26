@@ -1,0 +1,14 @@
+{
+  "id": "viper4-faker",
+  "category": "mice",
+  "order": 12,
+  "info": {
+    "name": "毒蝰 V4 Pro",
+    "brand": "Razer 雷蛇",
+    "model": "Viper V4 Pro",
+    "edition": "Faker 白色限定版",
+    "color": "白金配色",
+    "work": "Faker",
+    "series": "Faker Edition"
+  }
+}
